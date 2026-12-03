@@ -11,7 +11,7 @@ namespace ResearchPapersFoundationsOnly
     {
         static ResearchPapersFoundationsOnlyMod()
         {
-            new Harmony("cruesoe.researchpapersfoundationsonly").PatchAll();
+            new Harmony("cruesoe.researchpapersfoundationsonly").PatchAll(typeof(ResearchPapersFoundationsOnlyMod).Assembly);
         }
     }
 
